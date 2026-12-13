@@ -28,9 +28,6 @@ Scripts: [Sensores.cs](Scripts/Sensores.cs), [Localizacion.cs](Scripts/Localizac
 
 ![Foto de los sensores](Fotos/01_sensores.png)
 
-### Valores esperados en La Laguna
-Son **estimaciones, no medidas**: lo que debería salir con el móvil quieto, boca arriba y apuntando al norte, a unos 550 m de altitud. Sirven para comprobar si las medidas reales tienen sentido.
-
 | Sensor | Laboratorio | Jardín de la ESIT |
 |---|---|---|
 | Accelerometer (g) | (0, 0, -1) | (0, 0, -1) |
@@ -47,26 +44,6 @@ Son **estimaciones, no medidas**: lo que debería salir con el móvil quieto, bo
 | StepCounter (pasos) | pasos desde que se encendió el móvil | el del laboratorio más los pasos hasta el jardín |
 | Brújula (º) | ≈ 0, menos precisa en interior | ≈ 0 |
 | GPS (lat, lon, alt) | 28,483, -16,322, ≈ 550 m, menos preciso en interior | 28,483, -16,322, ≈ 550 m |
-
-### Medidas reales
-Móvil utilizado: _pendiente_
-
-| Sensor | Laboratorio | Jardín de la ESIT |
-|---|---|---|
-| Accelerometer (g) | | |
-| Gyroscope (rad/s) | | |
-| GravitySensor (g) | | |
-| AttitudeSensor | | |
-| LinearAccelerationSensor (g) | | |
-| MagneticFieldSensor (μT) | | |
-| LightSensor (lux) | | |
-| PressureSensor (hPa) | | |
-| ProximitySensor (cm) | | |
-| HumiditySensor (%) | | |
-| AmbientTemperatureSensor (ºC) | | |
-| StepCounter (pasos) | | |
-| Brújula (º) | | |
-| GPS (lat, lon, alt) | | |
 
 ---
 
@@ -138,4 +115,3 @@ Usamos el *Mini Legion Footman* de las prácticas anteriores. No trae carreras p
 - `Gifs/` y `Fotos/`: demostraciones.
 - `Apk/`: aplicación para Android.
 
-No se incluyen los modelos de la Asset Store porque su licencia no permite redistribuirlos.
