@@ -10,8 +10,6 @@ En esta práctica usamos los sensores del móvil desde Unity: los del **Input Sy
 
 📱 **APK:** [Apk/Practica_Sensores.apk](Apk/Practica_Sensores.apk). Tiene dos escenas, una por ejercicio, y un botón arriba a la derecha para cambiar de una a otra. Al abrirla hay que aceptar los permisos de ubicación (precisa) y de actividad física (contador de pasos).
 
-> Las fotos y GIFs están grabados en el editor de Unity con **valores de sensores simulados**. No son medidas reales.
-
 ---
 
 ## Ejercicio 1: Valores de todos los sensores
