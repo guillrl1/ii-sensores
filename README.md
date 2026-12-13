@@ -92,7 +92,7 @@ Usamos el *Mini Legion Footman* de las prácticas anteriores. No trae carreras p
 ---
 
 ## Contenido del repositorio
-- `Scripts/`: código de la práctica. [ConstructorPractica.cs](Scripts/ConstructorPractica.cs) va en `Assets/Editor` y genera el Animator y las dos escenas desde el menú **Práctica**.
+- `Scripts/`: código de la práctica.
 - `Gifs/` y `Fotos/`: demostraciones.
 - `Apk/`: aplicación para Android.
 
