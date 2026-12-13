@@ -28,6 +28,26 @@ Scripts: [Sensores.cs](Scripts/Sensores.cs), [Localizacion.cs](Scripts/Localizac
 
 ![Foto de los sensores](Fotos/01_sensores.png)
 
+### Valores esperados en La Laguna
+Son **estimaciones, no medidas**: lo que debería salir con el móvil quieto, boca arriba y apuntando al norte, a unos 550 m de altitud. Sirven para comprobar si las medidas reales tienen sentido.
+
+| Sensor | Laboratorio | Jardín de la ESIT |
+|---|---|---|
+| Accelerometer (g) | (0, 0, -1) | (0, 0, -1) |
+| Gyroscope (rad/s) | (0, 0, 0) | (0, 0, 0) |
+| GravitySensor (g) | (0, 0, -1) | (0, 0, -1) |
+| AttitudeSensor | (0, 0, 0, 1) | (0, 0, 0, 1) |
+| LinearAccelerationSensor (g) | (0, 0, 0) | (0, 0, 0) |
+| MagneticFieldSensor (μT) | módulo ≈ 39, alterado por ordenadores y metal | módulo ≈ 39 |
+| LightSensor (lux) | 300 - 500 | 10 000 - 50 000 de día |
+| PressureSensor (hPa) | ≈ 950 | ≈ 950 |
+| ProximitySensor (cm) | 5 (nada delante) | 5 (nada delante) |
+| HumiditySensor (%) | no disponible en casi ningún móvil | no disponible en casi ningún móvil |
+| AmbientTemperatureSensor (ºC) | no disponible en casi ningún móvil | no disponible en casi ningún móvil |
+| StepCounter (pasos) | pasos desde que se encendió el móvil | el del laboratorio más los pasos hasta el jardín |
+| Brújula (º) | ≈ 0, menos precisa en interior | ≈ 0 |
+| GPS (lat, lon, alt) | 28,483, -16,322, ≈ 550 m, menos preciso en interior | 28,483, -16,322, ≈ 550 m |
+
 ### Medidas reales
 Móvil utilizado: _pendiente_
 
