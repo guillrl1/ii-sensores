@@ -1,6 +1,6 @@
 # Universidad de La Laguna (ULL)
 ## Grado en Ingeniería Informática - Interfaces Inteligentes
-### Interfaces Multimodales: Uso de componentes en Unity3D (Parte 2) – Sensores del móvil
+### Interfaces Multimodales – Sensores del móvil
 
 **Hecho por:**
 - Guillermo López Concepción – alu0101620459@ull.edu.es
