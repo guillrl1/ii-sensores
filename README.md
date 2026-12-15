@@ -5,6 +5,7 @@
 **Hecho por:**
 - Guillermo López Concepción – alu0101620459@ull.edu.es
 - Manuel Cadenas García – alu0101636849@ull.edu.es
+- Marco Aguiar Álvarez - alu0101620961@ull.edu.es
 
 En esta práctica usamos los sensores del móvil desde Unity: los del **Input System** (acelerómetro, giroscopio, luz, etc.), la **brújula** y el **GPS**. Está hecha en Unity 6.5 (6000.5.11f1, URP).
 
